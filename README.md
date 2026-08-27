@@ -1,11 +1,9 @@
 # Credit Card Fraud Detection
 Live Demo : https://creditcardfrauddetectionnnnn.streamlit.app/
 ## Problem Statement
-
 Credit card fraud can cause financial losses for both customers and financial institutions. This project uses machine learning to identify potentially fraudulent transactions.
 
 ## Dataset
-
 The dataset contains transaction information such as transaction amount, merchant category, transaction hour, foreign transaction status, location mismatch, device trust score, transaction velocity, and cardholder age.
 The target variable is `is_fraud`.
 - 0 = Normal transaction
@@ -46,11 +44,11 @@ Random Forest feature importance was used to identify the features that contribu
 
 ## Why Accuracy Is Not Enough
 The dataset contains more normal transactions than fraudulent transactions. Because of this imbalance, a model could have high accuracy while still missing many fraudulent transactions. Precision, recall, and F1 score are therefore also used to evaluate the models.
-
+## Business Value
+This system can help financial institutions identify suspicious transactions and prioritize them for further investigation. It can potentially reduce financial losses and improve transaction security.
 
 ## How to Run
 
 Install the required libraries:
-
 ```bash
 pip install -r requirements.txt
